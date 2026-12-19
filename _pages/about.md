@@ -38,7 +38,7 @@ toc: true
 
 #### Tech Stack
 * Backend: Java, Spring Boot, JSP
-* Frontend: Vue2 / Vue3, JQuery
+* Frontend: Vue2 / Vue3 / TypeScript, JQuery
 * DB: Oracle, DB2, PostgreSQL, MySQL, MariaDB
 * Infra: Linux, Unix, Azure
 * Tools: IntelliJ, Eclipse, Swagger, Redis
